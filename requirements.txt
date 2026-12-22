@@ -1,0 +1,11 @@
+albumentations
+matplotlib
+numpy
+Pillow
+requests
+scikit-learn
+seaborn
+streamlit
+streamlit-lottie
+torch
+torchvision

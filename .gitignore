@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+.venv/
+env/
+.env
+
+# Model checkpoints & datasets
+*.pth
+*.pt
+*.rar
+*.zip
+temp shoulder/
+
+# IDE & OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
