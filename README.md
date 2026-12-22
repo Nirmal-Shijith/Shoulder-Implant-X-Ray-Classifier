@@ -29,11 +29,12 @@ A deep learning web application that classifies shoulder implant models from X-r
 ## Installation
 
 ```bash
-git clone <your-repo-url>
-cd "Shoulder Implant Detection"
+git clone https://github.com/Nirmal-Shijith/Shoulder-Implant-X-Ray-Classifier.git
+cd Shoulder-Implant-X-Ray-Classifier
 python -m venv .venv
-# Windows
-.venv\Scripts\activate
+
+# Windows (PowerShell)
+.venv\Scripts\Activate.ps1
 # macOS / Linux
 source .venv/bin/activate
 
